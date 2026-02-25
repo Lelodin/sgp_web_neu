@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPÖRRI GRAF PARTNER | APP AG | ARCHITEKTEN ETH FH SIA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!--
+ARCHITEKTUR-NOTATION
+
+HTML = Struktur-Ebene
+- Definiert Layout-Zonen
+- Definiert semantische Container
+- Enthält keine Logik
+- Enthält keine Zustände
+- Wird nicht direkt manipuliert, ausser #view als Render-Ziel
+
+Wichtige Zonen:
+- .layout-header  → Navigation
+- .layout-tags    → Filterbereich (dynamisch)
+- .layout-content → Layout-Container für dynamischen Content
+- #view           → einziges JS-Render-Ziel
+-->
+
+  <main class="container layout">
+
+    <!-- Abschnitt 1: Header (Titel + Tabs) -->
+    <header class="layout-header">
+      <div class="page-title">
+        <button
+          class="title-left nav-btn typo-title is-selectable"
+          type="button"
+          data-role="nav"
+          data-view="office"
+        >
+          <span>SPÖRRI GRAF PARTNER | APP AG</span><br>
+  		  <span>ARCHITEKTEN ETH FH SIA</span>
+        </button>
+
+        <button
+          class="title-center nav-btn typo-title is-selectable"
+          type="button"
+          data-role="nav"
+          data-view="projects"
+        >
+          <span>PROJEKTE</span>
+        </button>
+
+        <button
+          class="title-right nav-btn typo-title is-selectable"
+          type="button"
+          data-role="nav"
+          data-view="team"
+        >
+          <span>TEAM</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Abschnitt 2: Tags (Platz reserviert, auch wenn leer) -->
+    <section class="layout-tags" id="tags"></section>
+
+    <!-- Abschnitt 3: Content (Layout-Zone)
+     - .layout-content = Layout-Container (Spacing/Scroll/Constraints)
+     - #view = JS-Render-Ziel (hier wird dynamischer Content eingesetzt)
+     - Dropdowns/Details erscheinen später innerhalb von #view
+	 -->
+    <section class="layout-content">
+      <div id="view"></div>
+    </section>
+
+  </main>
+
+  <script src="app.utils.js"></script>
+  <script src="app.data.js"></script>
+  <script src="app.views.js"></script>
+  <script src="app.state.js"></script>
+  <script src="app.nav.js"></script>
+  <script src="app.main.js"></script>
+</body>
+</html>

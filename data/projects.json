@@ -1,0 +1,77 @@
+[
+  {
+    "id": "restaurant-bay",
+    "year": 2018,
+    "name": "Restaurant Bay",
+    "location": "Bern",
+    "type": "Umbau",
+    "tags": ["gastronomie", "verkauf", "entwicklung"],
+    "images": [
+      {
+        "thumb": "assets/images/restaurant-bay-thumb.jpg",
+        "full": "assets/images/restaurant-bay-01.jpg",
+        "alt": "Restaurant Bay Innenraum"
+      }
+    ]
+  },
+  {
+    "id": "wohnhaus-linden",
+    "year": 2021,
+    "name": "Wohnhaus Linden",
+    "location": "Zürich",
+    "type": "Neubau",
+    "tags": ["wohnen", "verwaltung", "entwicklungen", "wettbewerbe"],
+    "images": [
+      {
+        "thumb": "assets/images/wohnhaus-linden-thumb.jpg",
+        "full": "assets/images/wohnhaus-linden-01.jpg",
+        "alt": "Wohnhaus Linden Fassade"
+      }
+    ]
+  },
+  {
+    "id": "atelier-nord",
+    "year": 2019,
+    "name": "Atelier Nord",
+    "location": "Basel",
+    "type": "Innenausbau",
+    "tags": ["kultur", "objektdesign", "verkauf"],
+    "images": [
+      {
+        "thumb": "assets/images/atelier-nord-thumb.jpg",
+        "full": "assets/images/atelier-nord-01.jpg",
+        "alt": "Atelier Nord Arbeitsraum"
+      }
+    ]
+  },
+  {
+    "id": "schulhaus-west",
+    "year": 2016,
+    "name": "Schulhaus West",
+    "location": "Winterthur",
+    "type": "Sanierung",
+    "tags": ["bildung", "sport", "wettbewerbe"],
+    "images": [
+      {
+        "thumb": "assets/images/schulhaus-west-thumb.jpg",
+        "full": "assets/images/schulhaus-west-01.jpg",
+        "alt": "Schulhaus West Aussenansicht"
+      }
+    ]
+  },
+  {
+    "id": "pavillon-see",
+    "year": 2023,
+    "name": "Pavillon See",
+    "location": "Biel",
+    "type": "Neubau",
+    "tags": ["wohnen", "städtebau", "entwicklungen", "wettbewerbe", "verwaltung"],
+    "images": [
+      {
+        "thumb": "assets/images/pavillon-see-thumb.jpg",
+        "full": "assets/images/pavillon-see-01.jpg",
+        "alt": "Pavillon See Seeseite"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "section1": {
+    "title": "Tätigkeit",
+    "text": "HR-Eintrag 8. Mai 1990, Sitz in Bern\n\nProjektentwicklung | Ausführungsplanung | Projektmanagement | Bauleitung | Städtebau und Forschung | Generalunternehmerleistungen"
+  },
+  "section2": {
+    "title": "Verwaltungsrat und Geschäftsleitung",
+    "text": "Andrea Graf-Spörri | Dipl. Architektin ETH SIA | VR-Präsidentin\nLeo Graf | Dipl. Architekt ETH SIA\nCesare Benati | Dipl. Architekt FH\nMartin Spörri | lic.phil.nat. | Personal & Buchhaltung"
+  },
+  "section3": {
+    "left": {
+      "title": "Bern",
+      "text": "Kramgasse 6\nPostfach\nCH-3000 Bern 8\nT+41(0)31 310 04 04\ninfo@sgparch.ch"
+    },
+    "right": {
+      "title": "Zürich",
+      "text": "wasserwerkstrasse 129\nCH-8037 Zürich\nT+41(0)44 273 33 28\ninfo@sgparch.ch"
+    }
+  }
+}

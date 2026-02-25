@@ -1,0 +1,14 @@
+[
+  { "id": "wohnen", "label": "Wohnen" },
+  { "id": "städtebau", "label": "Städtebau" },
+  { "id": "wettbewerbe", "label": "Wettbewerbe" },
+  { "id": "entwicklungen", "label": "Entwicklungen" },
+  { "id": "bildung", "label": "Bildung" },
+  { "id": "kultur", "label": "Kultur" },
+  { "id": "sport", "label": "Sport" },
+  { "id": "gastronomie", "label": "Gastronomie" },
+  { "id": "verkauf", "label": "Verkauf" },
+  { "id": "industrie", "label": "Industrie" },
+  { "id": "verwaltung", "label": "Verwaltung" },
+  { "id": "objektdesign", "label": "Objektdesign" }
+]

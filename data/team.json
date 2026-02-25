@@ -1,0 +1,30 @@
+[
+  {
+    "id": "andrea-graf-spoerri",
+    "name": "Andrea Graf-Spörri",
+    "education": "Dipl. Architektin ETH SIA",
+    "role": "VR-Präsidentin",
+    "email": "andrea@sgparch.ch"
+  },
+  {
+    "id": "leo-graf",
+    "name": "Leo Graf",
+    "education": "Dipl. Architekt ETH SIA",
+    "role": "Geschäftsleitung",
+    "email": "leo@sgparch.ch"
+  },
+  {
+    "id": "cesare-benati",
+    "name": "Cesare Benati",
+    "education": "Dipl. Architekt FH",
+    "role": "Projektleitung",
+    "email": "cesare@sgparch.ch"
+  },
+  {
+    "id": "martin-spoerri",
+    "name": "Martin Spörri",
+    "education": "lic.phil.nat.",
+    "role": "Personal & Buchhaltung",
+    "email": "martin@sgparch.ch"
+  }
+]
